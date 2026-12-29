@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sinanmurad.github.io/sofrello/sitemap.xml
